@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hồ cá vui nhộn</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+    <div id="controls">
+        <button id="btnBackground" title="Đổi nền">🌅</button>
+        <button id="btnMusic" title="Phát / Dừng nhạc">🔊</button>
+    </div>
+
+    <audio id="bgm" loop>
+        <source src="audio/ocean.mp3" type="audio/mp3">
+    </audio>
+
+    <div id="aquarium">
+
+        <!-- Thợ lặn -->
+        <img src="images/diver1.png" class="diver" id="diver1">
+        <img src="images/diver2.png" class="diver" id="diver2">
+        <img src="images/diver3.png" class="diver" id="diver3">
+
+        <!-- Cá mập -->
+        <img src="images/shark.png" id="shark">
+
+        <!-- Rùa -->
+        <img src="images/turtle.png" id="turtle">
+
+        <!-- Đàn cá vàng -->
+        <img src="images/goldFishschool.png" id="goldfish">
+
+        <!-- Đàn cá mờ -->
+        <img src="images/faintSchool.png" id="faintfish">
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

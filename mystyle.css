@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: black;
+    font-family: Arial;
+}
+
+#aquarium {
+    width: 100vw;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Các nút điều khiển */
+#controls {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 100;
+}
+button {
+    padding: 10px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Nhân vật di chuyển */
+img {
+    position: absolute;
+    height: auto;
+    pointer-events: none;
+}
+
+/* Thợ lặn */
+.diver {
+    width: 120px;
+    animation: swimDiver 18s linear infinite;
+}
+
+#diver1 { top: 20%; animation-duration: 20s; }
+#diver2 { top: 45%; animation-duration: 22s; }
+#diver3 { top: 70%; animation-duration: 24s; }
+
+/* Cá mập */
+#shark {
+    width: 240px;
+    top: 30%;
+    animation: swimShark 14s linear infinite;
+}
+
+/* Rùa */
+#turtle {
+    width: 150px;
+    top: 65%;
+    animation: swimTurtle 28s linear infinite;
+}
+
+/* Đàn cá vàng */
+#goldfish {
+    width: 180px;
+    top: 50%;
+    animation: swimGold 32s linear infinite;
+}
+
+/* Đàn cá mờ */
+#faintfish {
+    width: 200px;
+    top: 80%;
+    opacity: 0.7;
+    animation: swimFaint 35s linear infinite;
+}
+
+/* ---------------- Animations ---------------- */
+
+@keyframes swimDiver {
+    0% { left: -150px; transform: scaleX(1);   }
+    50% { left: calc(100vw - 150px); transform: scaleX(1); }
+    51% { transform: scaleX(-1); }
+    100% { left: -150px; transform: scaleX(-1); }
+}
+
+@keyframes swimShark {
+    0% { left: 100vw; transform: scaleX(-1); }
+    50% { left: -300px; transform: scaleX(-1); }
+    51% { transform: scaleX(1); }
+    100% { left: 100vw; transform: scaleX(1); }
+}
+
+@keyframes swimTurtle {
+    0% { left: -200px; transform: scaleX(1); }
+    50% { left: calc(100vw - 200px); transform: scaleX(1); }
+    51% { transform: scaleX(-1); }
+    100% { left: -200px; transform: scaleX(-1); }
+}
+
+@keyframes swimGold {
+    0% { left: -200px; transform: scaleX(1); }
+    50% { left: calc(100vw - 200px); transform: scaleX(1); }
+    51% { transform: scaleX(-1); }
+    100% { left: -200px; transform: scaleX(-1); }
+}
+
+@keyframes swimFaint {
+    0% { left: 100vw; transform: scaleX(-1); }
+    50% { left: -200px; transform: scaleX(-1); }
+    51% { transform: scaleX(1); }
+    100% { left: 100vw; transform: scaleX(1); }
+}
